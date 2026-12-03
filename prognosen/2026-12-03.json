@@ -1,19 +1,19 @@
 {
- "date": "2026-11-29",
- "source": "Open-Meteo",
+ "date": "2026-12-03",
+ "source": "DWD über Bright Sky",
  "snow": false,
  "weather": {
-  "code": 61,
-  "text": "Leichter Regen",
-  "tMin": -0.7,
-  "tMax": 3.5,
+  "code": null,
+  "text": "Bedeckt",
+  "tMin": 4.7,
+  "tMax": 6.5,
   "sunHours": 0.0,
   "precip": 0.9
  },
- "pvKwh": 4.9,
+ "pvKwh": 1.4,
  "range": [
-  3.1,
-  5.8
+  0.7,
+  2.3
  ],
  "carKwh": 0.0,
  "carPercent": 0.0,
@@ -60,47 +60,47 @@
   },
   {
    "hour": 8,
-   "pv": 0.16,
+   "pv": 0.0,
    "car": 0.0
   },
   {
    "hour": 9,
-   "pv": 0.65,
+   "pv": 0.1,
    "car": 0.0
   },
   {
    "hour": 10,
-   "pv": 0.62,
+   "pv": 0.22,
    "car": 0.0
   },
   {
    "hour": 11,
-   "pv": 0.68,
+   "pv": 0.32,
    "car": 0.0
   },
   {
    "hour": 12,
-   "pv": 1.09,
+   "pv": 0.34,
    "car": 0.0
   },
   {
    "hour": 13,
-   "pv": 0.95,
+   "pv": 0.26,
    "car": 0.0
   },
   {
    "hour": 14,
-   "pv": 0.53,
+   "pv": 0.13,
    "car": 0.0
   },
   {
    "hour": 15,
-   "pv": 0.19,
+   "pv": 0.04,
    "car": 0.0
   },
   {
    "hour": 16,
-   "pv": 0.01,
+   "pv": 0.0,
    "car": 0.0
   },
   {
@@ -139,5 +139,5 @@
    "car": 0.0
   }
  ],
- "createdAt": "2026-11-29T14:41"
+ "createdAt": "2026-12-03T05:09"
 }
