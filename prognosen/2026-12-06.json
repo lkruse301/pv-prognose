@@ -1,19 +1,19 @@
 {
- "date": "2026-12-03",
- "source": "DWD über Bright Sky",
+ "date": "2026-12-06",
+ "source": "Open-Meteo",
  "snow": false,
  "weather": {
-  "code": null,
-  "text": "Bedeckt",
-  "tMin": 4.7,
-  "tMax": 6.5,
-  "sunHours": 0.0,
-  "precip": 0.9
+  "code": 57,
+  "text": "Gefrierender Niesel",
+  "tMin": -2.7,
+  "tMax": 0.6,
+  "sunHours": 2.3,
+  "precip": 0.0
  },
- "pvKwh": 1.4,
+ "pvKwh": 7.7,
  "range": [
-  0.7,
-  2.3
+  4.9,
+  9.2
  ],
  "carKwh": 0.0,
  "carPercent": 0.0,
@@ -60,42 +60,42 @@
   },
   {
    "hour": 8,
-   "pv": 0.0,
+   "pv": 0.07,
    "car": 0.0
   },
   {
    "hour": 9,
-   "pv": 0.1,
+   "pv": 0.59,
    "car": 0.0
   },
   {
    "hour": 10,
-   "pv": 0.22,
+   "pv": 1.09,
    "car": 0.0
   },
   {
    "hour": 11,
-   "pv": 0.32,
+   "pv": 1.35,
    "car": 0.0
   },
   {
    "hour": 12,
-   "pv": 0.34,
+   "pv": 1.78,
    "car": 0.0
   },
   {
    "hour": 13,
-   "pv": 0.26,
+   "pv": 1.65,
    "car": 0.0
   },
   {
    "hour": 14,
-   "pv": 0.13,
+   "pv": 0.93,
    "car": 0.0
   },
   {
    "hour": 15,
-   "pv": 0.04,
+   "pv": 0.25,
    "car": 0.0
   },
   {
@@ -139,5 +139,5 @@
    "car": 0.0
   }
  ],
- "createdAt": "2026-12-03T05:09"
+ "createdAt": "2026-12-06T14:50"
 }
