@@ -1,19 +1,19 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-09",
  "source": "Open-Meteo",
  "snow": false,
  "weather": {
-  "code": 57,
-  "text": "Gefrierender Niesel",
-  "tMin": -2.7,
-  "tMax": 0.6,
-  "sunHours": 2.3,
-  "precip": 0.0
+  "code": 80,
+  "text": "Leichte Schauer",
+  "tMin": 1.5,
+  "tMax": 6.9,
+  "sunHours": 0.0,
+  "precip": 11.3
  },
- "pvKwh": 7.7,
+ "pvKwh": 1.5,
  "range": [
-  4.9,
-  9.2
+  0.7,
+  2.4
  ],
  "carKwh": 0.0,
  "carPercent": 0.0,
@@ -60,42 +60,42 @@
   },
   {
    "hour": 8,
-   "pv": 0.07,
+   "pv": 0.01,
    "car": 0.0
   },
   {
    "hour": 9,
-   "pv": 0.59,
+   "pv": 0.07,
    "car": 0.0
   },
   {
    "hour": 10,
-   "pv": 1.09,
+   "pv": 0.32,
    "car": 0.0
   },
   {
    "hour": 11,
-   "pv": 1.35,
+   "pv": 0.46,
    "car": 0.0
   },
   {
    "hour": 12,
-   "pv": 1.78,
+   "pv": 0.21,
    "car": 0.0
   },
   {
    "hour": 13,
-   "pv": 1.65,
+   "pv": 0.23,
    "car": 0.0
   },
   {
    "hour": 14,
-   "pv": 0.93,
+   "pv": 0.12,
    "car": 0.0
   },
   {
    "hour": 15,
-   "pv": 0.25,
+   "pv": 0.03,
    "car": 0.0
   },
   {
@@ -139,5 +139,5 @@
    "car": 0.0
   }
  ],
- "createdAt": "2026-12-06T14:50"
+ "createdAt": "2026-12-09T19:16"
 }
