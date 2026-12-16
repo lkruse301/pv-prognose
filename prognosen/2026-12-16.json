@@ -1,22 +1,22 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-16",
  "source": "Open-Meteo",
  "snow": false,
  "weather": {
-  "code": 61,
-  "text": "Leichter Regen",
-  "tMin": 0.6,
-  "tMax": 4.2,
-  "sunHours": 0.0,
+  "code": 3,
+  "text": "Bedeckt",
+  "tMin": 6.6,
+  "tMax": 8.6,
+  "sunHours": 7.0,
   "precip": 0.0
  },
- "pvKwh": 3.0,
+ "pvKwh": 15.4,
  "range": [
-  1.5,
-  5.1
+  13.4,
+  18.0
  ],
- "carKwh": 0.0,
- "carPercent": 0.0,
+ "carKwh": 5.0,
+ "carPercent": 7.5,
  "hours": [
   {
    "hour": 0,
@@ -60,42 +60,42 @@
   },
   {
    "hour": 8,
-   "pv": 0.04,
+   "pv": 0.1,
    "car": 0.0
   },
   {
    "hour": 9,
-   "pv": 0.32,
+   "pv": 1.1,
    "car": 0.0
   },
   {
    "hour": 10,
-   "pv": 0.65,
+   "pv": 2.29,
    "car": 0.0
   },
   {
    "hour": 11,
-   "pv": 0.43,
+   "pv": 3.69,
    "car": 0.0
   },
   {
    "hour": 12,
-   "pv": 0.81,
-   "car": 0.0
+   "pv": 3.76,
+   "car": 2.15
   },
   {
    "hour": 13,
-   "pv": 0.44,
-   "car": 0.0
+   "pv": 3.12,
+   "car": 2.83
   },
   {
    "hour": 14,
-   "pv": 0.27,
+   "pv": 1.06,
    "car": 0.0
   },
   {
    "hour": 15,
-   "pv": 0.08,
+   "pv": 0.25,
    "car": 0.0
   },
   {
@@ -139,5 +139,5 @@
    "car": 0.0
   }
  ],
- "createdAt": "2026-12-12T20:58"
+ "createdAt": "2026-12-16T01:38"
 }
