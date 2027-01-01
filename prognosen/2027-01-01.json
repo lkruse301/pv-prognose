@@ -1,19 +1,19 @@
 {
- "date": "2026-12-29",
+ "date": "2027-01-01",
  "source": "Open-Meteo",
  "snow": false,
  "weather": {
-  "code": 61,
-  "text": "Leichter Regen",
-  "tMin": 4.8,
-  "tMax": 5.7,
-  "sunHours": 0.2,
-  "precip": 0.1
+  "code": 80,
+  "text": "Leichte Schauer",
+  "tMin": 0.5,
+  "tMax": 4.0,
+  "sunHours": 2.9,
+  "precip": 11.3
  },
- "pvKwh": 4.0,
+ "pvKwh": 8.0,
  "range": [
-  2.5,
-  4.7
+  5.1,
+  9.5
  ],
  "carKwh": 0.0,
  "carPercent": 0.0,
@@ -60,37 +60,37 @@
   },
   {
    "hour": 8,
-   "pv": 0.01,
+   "pv": 0.05,
    "car": 0.0
   },
   {
    "hour": 9,
-   "pv": 0.23,
+   "pv": 0.69,
    "car": 0.0
   },
   {
    "hour": 10,
-   "pv": 0.8,
+   "pv": 1.15,
    "car": 0.0
   },
   {
    "hour": 11,
-   "pv": 0.54,
+   "pv": 2.72,
    "car": 0.0
   },
   {
    "hour": 12,
-   "pv": 0.84,
+   "pv": 1.53,
    "car": 0.0
   },
   {
    "hour": 13,
-   "pv": 0.75,
+   "pv": 1.25,
    "car": 0.0
   },
   {
    "hour": 14,
-   "pv": 0.62,
+   "pv": 0.44,
    "car": 0.0
   },
   {
@@ -100,7 +100,7 @@
   },
   {
    "hour": 16,
-   "pv": 0.01,
+   "pv": 0.0,
    "car": 0.0
   },
   {
@@ -139,5 +139,5 @@
    "car": 0.0
   }
  ],
- "createdAt": "2026-12-29T13:56"
+ "createdAt": "2027-01-01T14:04"
 }
